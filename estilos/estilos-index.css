@@ -1,0 +1,87 @@
+body{
+background-image: url("../imagenes/index.jpg");
+background-size: cover;
+color:#f7f9f9;
+}
+
+
+.busqueda{
+ background-color: transparent;
+ display:flex;
+ flex-direction: row
+ width: 80%;
+ hight: 0px;
+ border:2px none #76448a;
+flex-wrap: wrap;
+ justify-content: center;
+ font-family:"Noto Serif",familia-generica;
+ gap:5px;
+}
+
+h1{
+ text-align: center;
+ font-family: "Open Sans", "DM Serif Text",familia-generica;
+}
+
+.boton{
+color: #dc7633;
+padding: 10px 20px;
+background-color:#1c2833;
+cursor: pointer;
+border: 2px none ;
+transform: scale(1.05)
+}
+
+
+.visual{
+display:flex;
+justify-content: center;
+width: 100%;
+height:300px;
+background: transparent;
+*/backdrop-filter: blur(5px);*/
+margin: 20px auto;
+border: 5px none red;
+ gap:50px;
+}
+
+img{
+margin: 20px;
+ width: 300px;
+ height: 200px;
+ border: 2px none green;
+ border-radius:20px;
+ filter:grayscale(100%);
+}
+img:hover{
+margin: 30px;
+filter:grayscale(0%);
+}
+.boton:hover{
+color: #d35400;
+box-shadow: 0px 0px 20px #d35400, 0px 0px 30px #d35400;
+transition:box-shadow 0.5s ease, transform 0.3s ease;
+border: 2px double ;
+border-raidus: 5px;
+background:#273746;
+}
+.contenedor:hover{
+height:200px;
+}
+.boton:focus{
+color:#8e44ad;
+box-shadow: 0px 0px 20px #4a235a,0px 0px 30px #4a235a;
+transition:box-shadow 1.3s ease, transform 0.3s ease;
+}
+
+.texto{
+text-decoration: underline;
+transform: scale(1.05);
+}
+
+h1:hover{
+transition:text-shadow 0.5s;
+text-shadow: 0px 0px 20px #a04000,0px 0px 20px #7d3c98
+
+
+

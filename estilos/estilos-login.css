@@ -1,0 +1,132 @@
+body{
+background-color: #0b1a34;
+background-size: cover;
+color:#f7f9f9;
+}
+
+h1{
+ text-align: center;
+ font-family: "Open Sans", "DM Serif Text",familia-generica;
+}
+
+.contenedor{
+width: 500px;
+height: 300px;
+margin:30px auto;
+padding: 20px;
+background-color:transparent;
+ backdrop-filter: blur(5px);
+color:#fff;
+margin-top:150px;
+border-radius: 10px;
+box-shadow: 0px 0px 30px #d35400,
+  	       0px 0px 50px #dc7633;
+display:flex;
+ flex-direction:column;
+ gap: 20px;
+ place-items: center;
+overflow: hidden;
+border: 5px solid;
+border-image:linear-gradient(#8000ff ,#f16136)1;
+animation: 2s newBorder infinite alternate,
+tamaño 3s, shadow 1s infinite;
+}
+
+@keyframes shadow {
+0% {
+box-shadow: 0px 0px 30px #d35400,
+  	       0px 0px 50px #dc7633;
+}
+25%{
+box-shadow: 0px 0px 30px #8000ff,
+  	       0px 0px 50px #d35400 ;
+}
+50%{
+box-shadow: 0px 0px 30px #8e44ad,
+  	       0px 0px 50px #8000ff;
+}
+
+100%{
+box-shadow: 0px 0px 30px #dc7633,
+  	       0px 0px 50px #8e44ad;
+}
+}
+
+@keyframes tamaño {
+from{
+height:50px;}
+
+to{ height:300px;}
+}
+
+@keyframes newBorder {
+0% {
+border-image: linear-gradient(#f16136,#8000ff )1;
+}
+25%{
+border-image: linear-gradient(#8000ff ,#f16136)1;
+}
+50%{
+border-image: linear-gradient(#f16136,#8000ff )1;
+}
+
+100%{
+border-image: linear-gradient(#8000ff ,#f16136)1;
+}
+}
+
+
+
+
+
+.boton1{
+border: 2px solid #01749f;
+background:#3b3f45;
+color:#01749f;
+border-radius:10px;
+height: 200px;
+width: 200px;
+
+}
+
+.contraseña{
+color:#ccc2dc ;
+height: 200px;
+background-color: #0b1a34;
+border:3px solid ;
+border-radius:3px;
+border-image:linear-gradient(#b81719,#2e68d4)1;
+border-radius:5px;
+}
+
+.contraseña:hover{
+box-shadow:0px 0px 20px #9e0c41,0px 0px 30px #9e0c41;
+transform: scale(1.05);
+}
+.contraseña:focus{
+box-shadow:0px 0px 20px #9e0c41,0px 0px 30px #9e0c41;
+transform: scale(1.05);
+}
+
+.boton1:hover{
+color:#06b0f0;
+transform: scale(1.05);
+box-shadow:0px 0px 20px #06b0f0,0px 0px 40px #06b0f0,0px 0px 50px #06b0f0;
+}
+.boton1:focus{
+color:#06b0f0;
+transform: scale(1.05);
+box-shadow:0px 0px 20px #06b0f0,0px 0px 40px #06b0f0,0px 0px 50px #06b0f0;
+}
+
+
+.texto{
+text-decoration: underline;
+transform: scale(1.05);
+}
+
+h1:hover{
+transition:text-shadow 0.5s;
+text-shadow: 0px 0px 20px #a04000,0px 0px 20px #7d3c98}
+
+
